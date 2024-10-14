@@ -9,3 +9,5 @@ How? Lottery! If I am running swimming lessons for 20 kids, I will post my event
 Lottery systems are great because you don’t have to first get a chance to go to an event, you just have to say you are interested and if you’re lucky you will be offered a chance. This gives people who need the time, the time to sign up properly without a time pressure. Accessibility!"
 
 Obtained From: https://ualberta-cmput301.github.io/projects/project_problem_descr.html
+
+# Members:
