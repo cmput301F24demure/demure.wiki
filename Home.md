@@ -11,3 +11,11 @@ Lottery systems are great because you don’t have to first get a chance to go t
 Obtained From: https://ualberta-cmput301.github.io/projects/project_problem_descr.html
 
 # Members:
+|    NAME     |    CCID     | GITHUB USER |
+| ----------- | ----------- | ----------- |
+| Chris Lynch | cclynch     |cclshadow    |
+| Zaryab Ahmed| zaryab1|AhmedZaryab|
+| Samuel Fritz| fritz1|sam-fritz1|
+| Abdullah Sherwani| asherwan|Abdullahs1214|
+| Gaven Barnes| gaven|gareba    |
+| Danielle Guloien| dguloien|dguloien|
