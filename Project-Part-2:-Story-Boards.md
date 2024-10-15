@@ -11,6 +11,12 @@
 **_FACILITY VIEW:_**
 
 **Organizer Profiles:**
+***
+<img width="566" alt="facilityview_organizer" src="https://github.com/user-attachments/assets/397df983-0742-4600-a95b-a5ee36a76145">
 
 **Admin Profiles:**
+*
+<img width="643" alt="facilityview_admin" src="https://github.com/user-attachments/assets/623329f8-62a0-4227-9203-0a26cedcc1a0">
+**
+
 
