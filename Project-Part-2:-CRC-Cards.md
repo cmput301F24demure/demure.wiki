@@ -30,7 +30,8 @@ Project Part 2: CRC Cards
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Create and manage invitations for event entrants. <br> - Track the status of each invitation (e.g., sent, accepted, declined). <br> - Associate invitations with specific events and entrants. <br> - Handle the lifecycle of an invitation from creation to response. <br> - Facilitate the registration process upon invitation acceptance. | - Event <br> - Entrant <br> - NotificationSys <br> - QRCode
+| - Create and manage invitations for event entrants. <br> - Track the status of each invitation (e.g., sent, accepted, declined). <br> - Associate invitations with specific events and entrants. <br> - Handle the lifecycle of an invitation from creation to response. <br> - Facilitate the registration process upon invitation acceptance. | - Event <br> - Entrant <br> - NotificationSys <br> - QRCode |
+
 ### **Event**
 
 | **Responsibilities** | **Collaborators** |
@@ -47,7 +48,7 @@ Project Part 2: CRC Cards
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Dispatch notifications regarding event outcomes (accepted, declined, substituted). <br> - Manage user preferences for receiving notifications. | - Entrant <br> - Organizer <br> - Event |
+| - Dispatch notifications regarding event outcomes (accepted, declined, substituted). <br> - Manage user preferences for receiving notifications. | - Entrant <br> - Organizer <br> - Event <br> - Invitation |
 
 ### **QRCode**
 
@@ -69,7 +70,7 @@ Project Part 2: CRC Cards
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Oversee event creation, modification, and removal. <br> - Generate and save QR codes for events. <br> - Monitor and manage waiting lists and participant lists. <br> - Dispatch notifications to participants. <br> - Manage organizer profile information. | - Event <br> - QRCode <br> - NotificationSys <br> - Organizer <br> - EventsView <br> - EventView <br> - AddEditDeleteEvent <br> - ProfileView <br> - AddEditDeleteProfile <br> - WaitingListView|
+| - Oversee event creation, modification, and removal. <br> - Generate and save QR codes for events. <br> - Monitor and manage waiting lists and participant lists. <br> - Dispatch notifications to participants. <br> - Manage organizer profile information. | - Event <br> - QRCode <br> - NotificationSys <br> - Organizer <br> - EventsView <br> - EventView <br> - AddEditDeleteEvent <br> - ProfileView <br> - AddEditDeleteProfile <br> - WaitingListView |
 
 ### **AdminController**
 
@@ -82,6 +83,7 @@ Project Part 2: CRC Cards
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Create and send invitations to entrants upon event selection. <br> - Update invitation statuses based on entrant responses. <br> - Manage the invitation lifecycle, including cancellations and re-invitations. <br> - Facilitate communication between entrants and organizers regarding invitations | - Invitation <br> - Entrant <br> - Event <br> - NotificationSys <br> - QRCode <br> - InvitationResponseFragment
+
 ### **EventController**
 
 | **Responsibilities** | **Collaborators** |
@@ -164,11 +166,17 @@ Project Part 2: CRC Cards
 |-|-|
 | - Present available images for user selection. | - Entrant <br> - Event |
 
+### **InvitationView**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+|- Display invitation details, status, and response options to entrants. | - Invitation <br> - Entrant|
+
 ### **InvitationResponseFragment**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Show the status of event invitations. <br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
+| - Show the status of event invitations. <br> - Allow entrants to accept or decline invitations. | - Invitation <br> - Event <br> - Entrant |
 
 ### **EventsView**
 
