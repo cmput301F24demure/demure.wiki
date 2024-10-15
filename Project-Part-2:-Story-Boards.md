@@ -59,6 +59,7 @@
 **_BOTTOM TAB NAVIGATION:_**
 
 This works the same in all profile types, an example is provided for user profiles!
+
 **User Profiles:**
 ***
 <img width="425" alt="bottomapp_user" src="https://github.com/user-attachments/assets/7aa2f84c-cbfc-4b43-9dd5-2257018c831a">
