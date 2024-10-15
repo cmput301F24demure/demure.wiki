@@ -47,6 +47,22 @@
 
 **_NOTIFICATION VIEW:_**
 
+**User Profiles:**
+***
+<img width="470" alt="notification_user" src="https://github.com/user-attachments/assets/90db2253-1f2f-4e1c-b39f-c1b3b4ad7393">
+
+**Organizer Profiles:**
+***
+<img width="460" alt="viewwaitlist_organizer" src="https://github.com/user-attachments/assets/e42a0b29-990b-4821-bdca-1550ae160088">
+
+
+**_BOTTOM TAB NAVIGATION:_**
+
+**User Profiles:**
+***
+<img width="425" alt="bottomapp_user" src="https://github.com/user-attachments/assets/7aa2f84c-cbfc-4b43-9dd5-2257018c831a">
+
+
 
 
 
