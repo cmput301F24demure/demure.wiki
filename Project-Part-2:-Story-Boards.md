@@ -20,11 +20,33 @@
 
 **_QR CODES:_**
 
-**Admin Profiles:**
+**User Profiles:**
 ***
 <img width="416" alt="qr_secondchance_user" src="https://github.com/user-attachments/assets/b1fc84fc-c34a-4822-8204-ce8310396aa4">
 <img width="426" alt="qr_joinwait" src="https://github.com/user-attachments/assets/1024a1ac-44f0-4791-91ea-3cb3289a6583">
 <img width="277" alt="qr_accept" src="https://github.com/user-attachments/assets/76e3434d-f732-4af0-bf06-8d6c893e564c">
+
+**Organizer Profiles:**
+***
+<img width="307" alt="organizer_qr" src="https://github.com/user-attachments/assets/87dc186c-a80f-4fc3-95ed-33f513641ff9">
+
+**_EVENT VIEW:_**
+
+**User Profiles:**
+***
+<img width="497" alt="event_userview" src="https://github.com/user-attachments/assets/cf052cad-97ba-4fa9-89e4-b0180fb3827d">
+
+**Organizer Profiles:**
+***
+<img width="387" alt="organizer_events" src="https://github.com/user-attachments/assets/18cf909d-0262-4ad7-a5b8-9398da38f11c">
+
+**Admin Profiles:**
+***
+<img width="695" alt="admin_eventview" src="https://github.com/user-attachments/assets/6fe31a7e-6133-4290-8cd5-77eaf9aff283">
+
+
+**_NOTIFICATION VIEW:_**
+
 
 
 
