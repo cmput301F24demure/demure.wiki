@@ -26,6 +26,11 @@ Project Part 2: CRC Cards
 |-|-|
 | - Serve as a general user entity to implement Entrant, Organizer, and Admin roles. <br> - Handle user sign-in and registration processes. <br> - Manage user account configurations. <br> - Facilitate device-based user identification. <br> - Ensure secure access without traditional usernames or passwords. | - Entrant <br> - Organizer <br> - Admin |
 
+### **Invitation**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Create and manage invitations for event entrants. <br> - Track the status of each invitation (e.g., sent, accepted, declined). <br> - Associate invitations with specific events and entrants. <br> - Handle the lifecycle of an invitation from creation to response. <br> - Facilitate the registration process upon invitation acceptance. | - Event <br> - Entrant <br> - NotificationSys <br> - QRCode
 ### **Event**
 
 | **Responsibilities** | **Collaborators** |
@@ -72,6 +77,11 @@ Project Part 2: CRC Cards
 |-|-|
 | - Perform administrative duties such as removing events, user profiles, and images. <br> - Browse and review lists of events and user profiles. <br> - Eliminate content that violates policies (QR codes, facilities). | - Event <br> - QRCode <br> - Facility <br> - Admin <br> - AdminDashboardView <br> - ProfilesView <br> - ProfileView <br> - AddEditDeleteProfileView <br> - EventsView <br> - AddEditDeleteEventView <br> - FacilitiesView <br> - FacilityView <br> - AddEditDeleteFacilityView <br> - QRCodeScanView |
 
+### **InvitationController**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Create and send invitations to entrants upon event selection. <br> - Update invitation statuses based on entrant responses. <br> - Manage the invitation lifecycle, including cancellations and re-invitations. <br> - Facilitate communication between entrants and organizers regarding invitations | - Invitation <br> - Entrant <br> - Event <br> - NotificationSys <br> - QRCode <br> - InvitationResponseFragment
 ### **EventController**
 
 | **Responsibilities** | **Collaborators** |
