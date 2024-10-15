@@ -9,7 +9,8 @@
 <img width="713" alt="image" src="https://github.com/user-attachments/assets/d835628f-97f9-43b7-91b0-31cfe324a89b">
 
 **_FACILITY VIEW:_**
-**Orgaanizer Profiles:**
+
+**Organizer Profiles:**
 
 **Admin Profiles:**
 
