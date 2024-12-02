@@ -15,3 +15,7 @@ The issue with the UML and Storyboards are to be remedied by having stable image
 |![](https
 
 # OOD Updated:
+
+Here Lies Our Updates UML:
+
+![](https://github.com/cmput301F24demure/301_project/blob/main/FinalUML.jpg)
