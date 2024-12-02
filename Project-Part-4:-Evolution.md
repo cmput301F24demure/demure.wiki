@@ -15,6 +15,8 @@ The issue with the UML and Storyboards are to be remedied by having stable image
 |![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.40.59_PM.png)|![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.43.04_PM.png)|
 |![]()|![]()|
 
+As you can see, functionally our story boards have not changed much. There is mostly just a difference in some stylistic components. We did elect to remove some button duplication to reduce bloating. 
+
 # OOD Updated:
 
 Here Lies Our Updates UML:
