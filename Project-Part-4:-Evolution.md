@@ -11,8 +11,8 @@ The issue with the UML and Storyboards are to be remedied by having stable image
 # UI Updates:
 |     |     |
 | ----------- | ----------- |
-|![]()|![]()|
-|![]()|![]()|
+|![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.24.37_PM.png)|![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.33.50_PM.png)|
+|![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.40.59_PM.png)|![](https://github.com/cmput301F24demure/301_project/blob/main/Screenshot_2024-12-02_at_3.43.04_PM.png)|
 |![]()|![]()|
 
 # OOD Updated:
