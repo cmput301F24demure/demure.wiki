@@ -1,3 +1,5 @@
+Tis portion saw use evolve our previous proof on concept into a functional application that can accomplish the intended use case. The objective was to build on previous feedback as well and follow best design practices of OOD and Scrum practices.
+
 On Feedback:
 
 All in all, our last submissions was quite successful. However, it wasn't without its issues.
